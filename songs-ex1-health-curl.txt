@@ -1,0 +1,9 @@
+(venv) theia:project$ (venv) theia:project$ curl -X GET -i -w '\n' localhost:50curl -X GET -i -w '\n' localhost:5000/health
+HTTP/1.1 200 OK
+Server: Werkzeug/2.1.2 Python/3.9.25
+Date: Sat, 15 Aug 2026 23:45:47 GMT
+Content-Type: application/json
+Content-Length: 16
+Connection: close
+
+{"status":"OK"}

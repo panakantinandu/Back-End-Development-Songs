@@ -1,0 +1,24 @@
+(venv) theia:project$ curl --request DELETE \
+>   -i -w '\n' \
+>   --url http://localhost:5000/song/14 \
+>   --header 'Content-Type: "application/json"'
+HTTP/1.1 204 NO CONTENT
+Server: Werkzeug/2.1.2 Python/3.9.25
+Date: Sat, 15 Aug 2026 23:56:31 GMT
+Content-Type: text/html; charset=utf-8
+Connection: close
+
+
+(venv) theia:project$ 
+(venv) theia:project$ curl --request DELETE \
+>   -i -w '\n' \
+>   --url http://localhost:5000/song/14 \
+>   --header 'Content-Type: "application/json"'
+HTTP/1.1 404 NOT FOUND
+Server: Werkzeug/2.1.2 Python/3.9.25
+Date: Sat, 15 Aug 2026 23:56:36 GMT
+Content-Type: application/json
+Content-Length: 29
+Connection: close
+
+{"message":"song not found"}
